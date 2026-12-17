@@ -1,0 +1,14 @@
+query,target,type
+a radiograph of the human chest,Chest,class_name
+a radiograph of the human hand,Hand,class_name
+a radiograph of the human head,Head,class_name
+a radiograph of the human leg,Leg,class_name
+a radiograph of the human neck,Neck,class_name
+a radiograph of the human pelvis,Pelvis,class_name
+a radiograph of the human teeth,Teeth,class_name
+PA and lateral thoracic radiograph,Chest,free_text
+periapical bitewing film,Teeth,free_text
+shin bone (tibia) radiograph,Leg,free_text
+x-ray of wrist and fingers,Hand,free_text
+sacroiliac joint and hip radiograph,Pelvis,free_text
+craniovertebral junction (C1-C2) lateral view,Neck,free_text

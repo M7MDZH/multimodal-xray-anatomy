@@ -1,0 +1,14 @@
+query,target,type,P@5,P@10,AP
+a radiograph of the human chest,Chest,class_name,1.0,1.0,0.997505597727919
+a radiograph of the human hand,Hand,class_name,1.0,1.0,0.9888888882266151
+a radiograph of the human head,Head,class_name,0.4,0.5,0.5598847517100072
+a radiograph of the human leg,Leg,class_name,0.8,0.9,0.778275243493364
+a radiograph of the human neck,Neck,class_name,0.8,0.7,0.6338351621594152
+a radiograph of the human pelvis,Pelvis,class_name,0.8,0.8,0.7226047029804188
+a radiograph of the human teeth,Teeth,class_name,0.8,0.9,0.6771099783040015
+PA and lateral thoracic radiograph,Chest,free_text,0.2,0.4,0.5515405881312596
+periapical bitewing film,Teeth,free_text,1.0,0.9,0.8625823151709824
+shin bone (tibia) radiograph,Leg,free_text,0.6,0.3,0.26877675746358776
+x-ray of wrist and fingers,Hand,free_text,1.0,1.0,1.0
+sacroiliac joint and hip radiograph,Pelvis,free_text,1.0,1.0,0.9893456606501161
+craniovertebral junction (C1-C2) lateral view,Neck,free_text,1.0,0.9,0.922627649672215
