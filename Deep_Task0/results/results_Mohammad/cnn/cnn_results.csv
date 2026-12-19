@@ -1,0 +1,3 @@
+task,method,model,k,seed,split,accuracy,macro_f1
+task1_supervised,cnn_full,ResNet-50,all,42,val,0.9893617021276596,0.9858888004881278
+task1_supervised,cnn_full,ResNet-50,all,42,test,0.978494623655914,0.9592012288786483

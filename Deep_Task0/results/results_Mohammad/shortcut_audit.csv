@@ -1,0 +1,3 @@
+method,accuracy,macro_f1
+Majority baseline,0.2765957446808511,0.06190476190476191
+Metadata logistic regression,0.6542553191489362,0.4884533523554349

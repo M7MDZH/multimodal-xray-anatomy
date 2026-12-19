@@ -1,8 +1,0 @@
-image_id,filepath,label,label_idx,group_id,split
-698,Neck/Img5170.jpg,Neck,4,698,train
-235,Chest/Img5619.jpg,Chest,0,235,train
-825,Pelvis/Img5440.jpg,Pelvis,5,825,train
-492,Head/Img5578.jpg,Head,2,492,train
-678,Leg/Img6446.jpg,Leg,3,678,train
-1209,Teeth/50.jpg,Teeth,6,1209,train
-375,Hand/Img5394.jpg,Hand,1,375,train
